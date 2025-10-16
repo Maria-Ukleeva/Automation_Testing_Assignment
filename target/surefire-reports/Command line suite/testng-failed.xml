@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Command line suite]" verbose="0">
+  <test thread-count="5" name="Command line test(failed)" verbose="0">
+    <classes>
+      <class name="api.CreateUserTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="cleanUp"/>
+          <include name="shouldNotCreateNewUserWithInvalidParameters"/>
+          <include name="shouldCreateNewUser"/>
+        </methods>
+      </class> <!-- api.CreateUserTest -->
+      <class name="ui.tests.BaseUITest">
+        <methods>
+          <include name="shutDown"/>
+        </methods>
+      </class> <!-- ui.tests.BaseUITest -->
+      <class name="ui.tests.ShoppingCartTest">
+        <methods>
+          <include name="shouldAddItemsInShoppingCart"/>
+          <include name="shutDown"/>
+          <include name="openLoginPage"/>
+          <include name="shouldRemoveItemsInShoppingCart"/>
+          <include name="setUp"/>
+          <include name="shouldCalculateItems"/>
+        </methods>
+      </class> <!-- ui.tests.ShoppingCartTest -->
+      <class name="api.RetrieveUserListTest">
+        <methods>
+          <include name="shouldRetrieveUserList"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- api.RetrieveUserListTest -->
+      <class name="ui.tests.LoginTest">
+        <methods>
+          <include name="shouldSuccessfulLogin"/>
+          <include name="openLoginPage"/>
+          <include name="shutDown"/>
+          <include name="setUp"/>
+          <include name="shouldNotLoginWithWrongCredentials"/>
+          <include name="shouldNotLoginWithLockedUser"/>
+        </methods>
+      </class> <!-- ui.tests.LoginTest -->
+      <class name="api.DeleteUserTest">
+        <methods>
+          <include name="shouldDeleteUser"/>
+          <include name="shouldReturnErrorWhenUserNotFound"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- api.DeleteUserTest -->
+      <class name="api.UpdateUserInformationTest">
+        <methods>
+          <include name="cleanUp"/>
+          <include name="shouldUpdateUserInformation"/>
+          <include name="shouldReturnErrorWhenUserNotFound"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- api.UpdateUserInformationTest -->
+      <class name="api.GetUserTest">
+        <methods>
+          <include name="shouldReturnErrorWhenUserNotFound"/>
+          <include name="setUp"/>
+          <include name="shouldGetSpecificUser"/>
+        </methods>
+      </class> <!-- api.GetUserTest -->
+      <class name="ui.tests.CheckoutTest">
+        <methods>
+          <include name="shouldCompleteCheckoutProcess"/>
+          <include name="shouldNotCompleteCheckoutProcessWithoutInformation"/>
+          <include name="shutDown"/>
+          <include name="openLoginPage"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- ui.tests.CheckoutTest -->
+    </classes>
+  </test> <!-- Command line test(failed) -->
+</suite> <!-- Failed suite [Command line suite] -->

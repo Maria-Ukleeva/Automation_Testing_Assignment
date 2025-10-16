@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuite tests="28" failures="1" name="TestSuite" time="24.864" errors="0" skipped="27">
+  <properties>
+    <property name="idea.version" value="2022.2.3"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="java.vm.version" value="19.0.1+10-21"/>
+    <property name="sun.boot.library.path" value="C:\Users\willi\.jdks\openjdk-19.0.1\bin"/>
+    <property name="maven.multiModuleProjectDirectory" value="C:\Users\willi\Desktop\Java automation\Testing Assignment\Automation_Testing_Assignment"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="guice.disable.misplaced.annotation.check" value="true"/>
+    <property name="path.separator" value=";"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="user.script" value=""/>
+    <property name="user.country" value="RU"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="user.dir" value="C:\Users\willi\Desktop\Java automation\Testing Assignment\Automation_Testing_Assignment"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="java.runtime.version" value="19.0.1+10-21"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.io.tmpdir" value="C:\Users\willi\AppData\Local\Temp\"/>
+    <property name="line.separator" value="
+"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="user.variant" value=""/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="maven.ext.class.path" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2022.2.3\plugins\maven\lib\maven-event-listener.jar"/>
+    <property name="classworlds.conf" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2022.2.3\plugins\maven\lib\maven3\bin\m2.conf"/>
+    <property name="sun.jnu.encoding" value="Cp1251"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="C:\Users\willi\.jdks\openjdk-19.0.1\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Amazon Corretto\jdk11.0.18_10\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\willi\Downloads\apache-maven-3.8.7-bin\apache-maven-3.8.7\bin;C:\Program Files\Git\cmd;C:\Users\willi\Downloads\allure-commandline-2.21.0\allure-2.21.0\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\willi\Desktop\Java automation\WebDriver\Yandex;C:\Users\willi\Desktop\Java automation\WebDriver\Chrome;C:\Program Files\Calibre2\;C:\Users\willi\AppData\Local\Microsoft\WindowsApps;;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2022.2.3\bin;;."/>
+    <property name="maven.conf" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2022.2.3\plugins\maven\lib\maven3/conf"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="java.class.version" value="63.0"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="os.version" value="10.0"/>
+    <property name="user.home" value="C:\Users\willi"/>
+    <property name="user.timezone" value="Europe/Moscow"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.specification.version" value="19"/>
+    <property name="user.name" value="Maria"/>
+    <property name="java.class.path" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2022.2.3\plugins\maven\lib\maven3\boot\plexus-classworlds-2.6.0.jar;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2022.2.3\plugins\maven\lib\maven3\boot\plexus-classworlds.license"/>
+    <property name="java.vm.specification.version" value="19"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="sun.java.command" value="org.codehaus.classworlds.Launcher -Didea.version=2022.2.3 test"/>
+    <property name="java.home" value="C:\Users\willi\.jdks\openjdk-19.0.1"/>
+    <property name="user.language" value="ru"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.version" value="19.0.1"/>
+    <property name="native.encoding" value="Cp1251"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="sun.stderr.encoding" value="UTF-8"/>
+    <property name="maven.home" value="C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2022.2.3\plugins\maven\lib\maven3"/>
+    <property name="file.separator" value="\"/>
+    <property name="java.version.date" value="2022-10-18"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="sun.stdout.encoding" value="UTF-8"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+  </properties>
+  <testcase classname="ui.tests.CheckoutTest" name="openLoginPage" time="3.104">
+    <failure type="java.lang.NullPointerException">java.lang.NullPointerException
+	at java.base/java.util.Objects.requireNonNull(Objects.java:233)
+	at org.openqa.selenium.support.ui.FluentWait.&lt;init&gt;(FluentWait.java:106)
+	at org.openqa.selenium.support.ui.WebDriverWait.&lt;init&gt;(WebDriverWait.java:85)
+	at org.openqa.selenium.support.ui.WebDriverWait.&lt;init&gt;(WebDriverWait.java:45)
+	at ui.pages.BasePage.&lt;init&gt;(BasePage.java:15)
+	at ui.pages.LoginPage.&lt;init&gt;(LoginPage.java:25)
+	at ui.tests.CheckoutTest.openLoginPage(CheckoutTest.java:22)
+</failure>
+    <system-out>Configuring TestNG with: org.apache.maven.surefire.testng.conf.TestNG652Configurator@617c74e5
+</system-out>
+    <system-err>SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Starting ChromeDriver 141.0.7390.76 (d6fcfbb51aac4df61d06692d4a62fd8b9aaf3c3a-refs/branch-heads/7390_65@{#3}) on port 57155
+Only local connections are allowed.
+Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+ChromeDriver was started successfully on port 57155.
+окт. 15, 2025 7:52:14 PM org.openqa.selenium.remote.ProtocolHandshake createSession
+INFO: Detected dialect: W3C
+</system-err>
+  </testcase>
+  <testcase classname="ui.tests.LoginTest" name="openLoginPage" time="3.105">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.ShoppingCartTest" name="openLoginPage" time="3.105">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.CreateUserTest" name="setUp" time="3.106">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.DeleteUserTest" name="setUp" time="3.106">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.GetUserTest" name="setUp" time="3.106">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.RetrieveUserListTest" name="setUp" time="3.106">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.UpdateUserInformationTest" name="setUp" time="3.106">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.CreateUserTest" name="shouldCreateNewUser" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.CreateUserTest" name="shouldNotCreateNewUserWithInvalidParameters" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.DeleteUserTest" name="shouldDeleteUser" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.DeleteUserTest" name="shouldReturnErrorWhenUserNotFound" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.GetUserTest" name="shouldGetSpecificUser" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.GetUserTest" name="shouldReturnErrorWhenUserNotFound" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.RetrieveUserListTest" name="shouldRetrieveUserList" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.UpdateUserInformationTest" name="shouldReturnErrorWhenUserNotFound" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.UpdateUserInformationTest" name="shouldUpdateUserInformation" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.CheckoutTest" name="shouldCompleteCheckoutProcess" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.CheckoutTest" name="shouldNotCompleteCheckoutProcessWithoutInformation" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.LoginTest" name="shouldNotLoginWithLockedUser" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.LoginTest" name="shouldNotLoginWithWrongCredentials" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.LoginTest" name="shouldSuccessfulLogin" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.ShoppingCartTest" name="shouldAddItemsInShoppingCart" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.ShoppingCartTest" name="shouldCalculateItems" time="0">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.ShoppingCartTest" name="shouldRemoveItemsInShoppingCart" time="0.004">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.CreateUserTest" name="cleanUp" time="0.004">
+    <skipped/>
+  </testcase>
+  <testcase classname="api.UpdateUserInformationTest" name="cleanUp" time="0.005">
+    <skipped/>
+  </testcase>
+  <testcase classname="ui.tests.BaseUITest" name="shutDown" time="0.007">
+    <skipped/>
+  </testcase>
+</testsuite>

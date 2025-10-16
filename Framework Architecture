@@ -1,0 +1,6 @@
+- API and UI tests are separated
+- Page Object pattern is used for UI tests
+- Data management separated from test execution
+- Common methods in base classes
+- Reusable utility functions
+- Shared test data management
